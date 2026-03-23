@@ -1,0 +1,326 @@
+// кнопка больше в каталоге
+.catalog-more {
+    margin-top: 50px;
+}
+// ------
+// страница о нас
+.about {
+    padding: 50px 0;
+    .container {
+        display: flex;
+        align-content: space-between;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        .left-about {
+            width: 30%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .right-about {
+            height: 300px;
+            width: 65%;
+            background-image: url(/img/about.jpg);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .item-about {
+            border-radius: 20px;
+            padding: 10px;
+            text-align: center;
+            p {
+                color: #f7f7f7;
+                font-family: "Roboto";
+                font-size: 20px;
+            }
+        }
+    }
+}
+.about_advantages {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    .block-advantages {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        border-radius: 20px;
+        width: 300px;
+        height: 200px;
+        padding: 20px;
+        h5 {
+            font-family: "CirceRounded";
+            font-weight: 400;
+            font-size: 40px;
+            margin-bottom: 35px;
+        }
+        p {
+            font-family: "Roboto";
+            font-weight: 400;
+            font-size: 20px;
+        }
+    }
+    .separator {
+        width: 1px;
+        height: 200px;
+        background-color: #50cd4b;
+    }
+}
+// ---------
+// контакты
+.contact-pages {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    a {
+        color: #262626;
+        font-size: 30px;
+        &:hover {
+            transition: 0.3s;
+            color: #50cd4b !important;
+            text-decoration: underline;
+        }
+    }
+    .map {
+        iframe {
+            border: none;
+            border-radius: 20px;
+        }
+    }
+}
+// ---------
+// вход
+.login-user {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    .form {
+        margin-top: 20px;
+        form {
+            width: 500px;
+            .item-input {
+                display: flex;
+                flex-direction: column;
+                margin-bottom: 15px;
+                input,
+                textarea {
+                    font-family: "Roboto";
+                    font-weight: 400;
+                    font-size: 15px;
+                    box-sizing: border-box;
+                    border: 1px solid #50cd4b;
+                    border-radius: 20px;
+                    background-color: #26262600;
+                    height: 40px;
+                    width: 100%;
+                    padding: 5px 10px;
+                }
+                textarea {
+                    min-height: 100px;
+                    resize: none;
+                }
+            }
+            button {
+                width: 100%;
+                color: #f7f7f7;
+                cursor: pointer;
+                margin-bottom: 20px;
+                &:hover {
+                    color: #262626;
+                }
+            }
+        }
+        .checkbox-block {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            .checkbox-category {
+                display: flex;
+                align-items: center;
+                label {
+                    font-size: 15px;
+                }
+                input {
+                    background-color: rgba(255, 255, 255, 0);
+                    border: 1px solid #50cd4b;
+                    width: 20px !important;
+                }
+            }
+        }
+        input[type="file"] {
+            border: none !important;
+        }
+    }
+    span {
+        font-family: "Roboto";
+        font-weight: 400;
+        font-size: 15px;
+        cursor: pointer;
+        color: #262626;
+        text-decoration: underline;
+        &:hover {
+            color: #50cd4b;
+        }
+    }
+    label {
+        font-family: "Roboto";
+        font-size: 20px;
+        font-weight: 400;
+        margin-bottom: 10px;
+    }
+    .none {
+        display: none;
+    }
+}
+// ---------
+// ЛК
+.account-user {
+    margin-top: 50px;
+    .block-function-account {
+        margin-top: 20px;
+    }
+}
+// -----------
+// все товары админа
+.all-product {
+    border-collapse: collapse; /* Изменено с separate на collapse */
+    text-indent: initial;
+    border-spacing: 0; /* Обнуляем border-spacing */
+    margin-top: 50px;
+    margin-bottom: 50px;
+    width: 100%;
+    td {
+        font-family: "CirceRounded";
+        font-weight: 300;
+        font-size: 15px;
+        color: #131313;
+        border-right: 2px solid #131313;
+        border-bottom: 2px solid #131313;
+        padding: 20px;
+        text-align: center;
+        &:last-child {
+            border-right: none;
+        }
+    }
+    tr {
+        border-bottom: 2px solid #131313;
+    }
+    th {
+        font-family: "Roboto";
+        font-size: 15px;
+        color: #131313;
+        font-weight: 500;
+        border-right: 2px solid #131313;
+        border-bottom: 2px solid #131313;
+        &:nth-child(5) {
+            border-right: none;
+        }
+        &:nth-child(6) {
+            border-right: none;
+        }
+    }
+}
+.card-pages {
+    .card {
+        max-height: none;
+        height: auto;
+        max-width: none;
+        width: 100%;
+        flex-direction: row;
+        border: none;
+        .img-card-container {
+            width: 500px;
+            height: auto;
+        }
+        .text-card {
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            text-align: justify;
+        }
+    }
+    form {
+        min-height: 300px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+    }
+}
+.scroll {
+    width: 100%;
+}
+.basket {
+    .but-basket {
+        font-family: "CirceRounded";
+        font-weight: 300;
+        text-align: center;
+        font-size: 20px;
+        color: #131313;
+        // padding: 20px;
+        text-align: center;
+    }
+    form {
+        height: 250px;
+        width: 300px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        input {
+            font-family: "Roboto";
+            font-weight: 400;
+            font-size: 15px;
+            box-sizing: border-box;
+            border: 1px solid #50cd4b;
+            border-radius: 20px;
+            background-color: #26262600;
+            height: 40px;
+            width: 100%;
+            padding: 5px 10px;
+        }
+        textarea {
+            min-height: 100px;
+            resize: none;
+        }
+    }
+    button {
+        width: 100%;
+        color: #f7f7f7;
+        cursor: pointer;
+        margin-bottom: 20px;
+        &:hover {
+            color: #262626;
+        }
+    }
+}
+.user-data {
+    font-family: "Roboto";
+    font-size: 15px;
+    color: #131313;
+    button {
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+}
+.none-card {
+    font-family: "Roboto";
+    font-size: 15px;
+    color: #131313;
+}
+.doci {
+    p{
+        width: 100%;
+        font-family: "Roboto";
+        font-size: 15px;
+        color: #131313;
+        font-weight: 300;
+        text-indent: 20px;
+        line-height: 1.5;
+        text-align: justify;
+    }
+}

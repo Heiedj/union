@@ -1,0 +1,499 @@
+@import "null.scss";
+// #F7F7F7 #FFFFFF - white
+// #262626 - black;
+// #50CD4B - green;
+// loader
+
+// --------
+
+div {
+  box-sizing: border-box;
+}
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 10px;
+}
+body {
+  background-color: #f7f7f7;
+}
+// h1
+h1 {
+  font-family: "CirceRounded";
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 64px;
+}
+// -----------
+// h3
+h3 {
+  font-family: "CirceRounded";
+  font-weight: 400;
+  color: #262626;
+  font-size: 45px;
+}
+// -----------
+// button
+button {
+  background-color: #50cd4b;
+  border: 1px solid #50cd4b;
+  padding: 10px 30px;
+  border-radius: 20px;
+}
+button:hover {
+  background-color: #f7f7f700;
+  border: 1px solid #50cd4b;
+  transition: 0.8s;
+  a {
+    color: #50cd4b;
+    transition: 0.2s;
+  }
+}
+// -----------
+// a
+a {
+  color: #f7f7f7;
+  font-family: "Roboto";
+  font-weight: 400;
+  font-size: 20px;
+}
+// -----------
+// Шапка
+header {
+  padding: 0 !important;
+  z-index: 1;
+  position: absolute;
+  min-height: 70px;
+  height: auto;
+  border-radius: 20px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  nav {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    a {
+      font-family: "Roboto";
+      font-weight: 400;
+      color: #262626;
+      font-size: 20px;
+      &:hover {
+        transition: 0.3s;
+        color: #50cd4b;
+        text-decoration: underline;
+      }
+    }
+    ul {
+      display: flex;
+      max-width: 900px;
+      width: 100%;
+      margin: 0 40px;
+      justify-content: space-between;
+    }
+  }
+}
+// -------------------------
+
+// Креатив
+.creative {
+  display: flex;
+  align-items: center;
+  height: 1000px;
+  background-image: url(/img/creative.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  .text {
+    margin-left: 100px;
+    h3 {
+      color: #ffffff;
+      margin: 20px 0;
+    }
+  }
+}
+// -------------------------
+// Каталог главной
+.catalog-index {
+  margin-top: 50px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  a {
+    display: block;
+  }
+  .card-click {
+    margin-top: 20px;
+    width: 300px;
+    height: 500px;
+    .card-index-catalog {
+      width: 100%;
+      height: 100%;
+      border-radius: 20px;
+      .hover-card-index {
+        height: 100%;
+        width: 100%;
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: center;
+        border-radius: 20px;
+        h4 {
+          margin-bottom: 30px;
+          font-family: "Roboto";
+          font-size: 30px;
+          font-weight: 400;
+        }
+      }
+      .hover-card-index:hover {
+        background-color: #26262674;
+        transition: 0.8s;
+      }
+    }
+  }
+}
+#pc {
+  background-image: url(/img/PC.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#phone {
+  background-image: url(/img/phone.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#pad {
+  background-image: url(/img/pad.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#accessories {
+  background-image: url(/img/accessories.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+// -------------------------
+// Преимущества
+.advantages {
+  margin-top: 50px;
+  h3 {
+    margin-bottom: 50px;
+  }
+  .advantages-ul {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    .block-advantages {
+      border-radius: 20px;
+      margin-top: 20px;
+      width: 300px;
+      height: 250px;
+      padding: 20px;
+      h5 {
+        font-family: "CirceRounded";
+        font-weight: 400;
+        font-size: 25px;
+        margin-bottom: 35px;
+      }
+      p {
+        font-family: "Roboto";
+        font-weight: 400;
+        font-size: 20px;
+      }
+    }
+  }
+}
+#pickup {
+  background-image: url(/img/pickup.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#service {
+  background-image: url(/img/service.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#delivery {
+  background-image: url(/img/delivery.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#price {
+  background-image: url(/img/price.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+// -------------------------
+// card
+.catalog {
+  margin-top: 50px;
+}
+.catalog-card {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.card {
+  margin-top: 50px;
+  border: 1px solid #262626;
+  border-radius: 20px;
+  max-width: 300px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  max-height: 450px;
+  height: 450px;
+  .img-card-container {
+    width: 280px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+  }
+  p {
+    font-family: "Roboto";
+    font-weight: 400;
+    color: #262626;
+    font-size: 20px;
+  }
+  .new-price {
+    font-weight: 500;
+  }
+  .block-button {
+    display: flex;
+    justify-content: space-between;
+    .card-button {
+      width: 130px;
+      height: 40px;
+      padding: 0;
+      a {
+        font-size: 15px;
+      }
+    }
+    .more {
+      background-color: #262626;
+      border: 1px solid #262626;
+    }
+  }
+  .more:hover {
+    border: 1px solid #262626;
+    background-color: #26262600;
+    a {
+      color: #262626;
+    }
+  }
+}
+// -------------------------
+//faq
+.faq {
+  margin-top: 50px;
+  .accordeon {
+    margin: 0 auto;
+    margin-top: 50px;
+    max-width: 1400px;
+    .item {
+      margin-bottom: 20px;
+      .item-name {
+        background: #f7f7f7;
+        height: 70px;
+        border-radius: 43px;
+        position: relative;
+        z-index: 3;
+        border: 1px solid #50cd4b;
+        p {
+          color: #262626;
+          font-family: "CirceRounded";
+          font-weight: 400;
+          padding-left: 30px;
+          padding-top: 15px;
+          font-size: 30px;
+          display: inline-block;
+        }
+        .item-arrow {
+          float: right;
+          margin-top: 18px;
+          margin-right: 18px;
+        }
+      }
+    }
+  }
+}
+.item-name:hover {
+  cursor: pointer;
+}
+.item-wrapper {
+  background: #e6e4e4;
+  padding-top: 43px;
+  position: relative;
+  margin-top: -30px;
+  border-radius: 12px;
+  display: none;
+  transition: all 1s ease;
+  p {
+    padding-left: 30px;
+    padding-bottom: 15px;
+    color: #262626;
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 20px;
+  }
+}
+.item--open .item-wrapper {
+  display: block;
+}
+
+.item--open .item-arrow {
+  transform: rotate(180deg);
+  position: relative;
+  top: -10px;
+}
+// -------------------------
+// подвал
+footer {
+  margin-top: 50px;
+  background-color: #262626;
+  p {
+    color: #f7f7f7;
+    font-family: "Roboto";
+    font-size: 10px;
+  }
+  .menu-footer {
+    margin: 0 auto;
+    margin: 50px;
+    display: flex;
+    align-items: center;
+    div {
+      display: flex;
+      justify-content: center;
+      flex: 0 0 33.33%;
+    }
+    nav {
+      align-items: center;
+      flex: 0 0 33.33%;
+      ul {
+        display: flex;
+        flex-wrap: wrap;
+        li {
+          flex: 1 0 50%;
+          margin-bottom: 10px;
+        }
+      }
+    }
+    a {
+      font-size: 18px;
+      &:hover {
+        transition: 0.3s;
+        color: #50cd4b !important;
+        text-decoration: underline;
+      }
+    }
+    .footer-logo {
+      img {
+        width: 245px;
+      }
+    }
+    .contact-footer {
+      display: flex;
+      justify-content: space-between;
+      a {
+        color: #f7f7f7;
+        font-family: "Roboto";
+        font-weight: 400;
+        font-size: 20px;
+      }
+    }
+  }
+}
+address {
+  font-style: normal;
+}
+// -------------------------
+.catalog {
+  form {
+    button {
+      color: #f7f7f7;
+      font-family: "Roboto";
+      font-weight: 400;
+      font-size: 15px;
+    }
+  }
+}
+
+.orders {
+  display: flex;
+  width: 60%;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.order {
+  flex: 1;
+  border: 1px solid #50cd4b;
+  margin: 10px;
+  margin-top: 0;
+  min-width: 300px;
+  // text-align: center;
+  border-radius: 5px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: flex-start;
+  p {
+    color: #262626;
+    font-family: "Roboto";
+    font-weight: 300;
+    margin-bottom: 5px;
+  }
+  .data-order {
+    margin-bottom: 20px;
+  }
+  .function-order {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    .button {
+      margin: 5px;
+      display: block;
+    }
+  }
+}
+.function-order {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  .button {
+    font-family: "CirceRounded";
+    border-radius: 10px;
+    font-size: 16px;
+    padding: 10px;
+    margin: 5px;
+    display: block;
+    border: 1px solid #50cd4b;
+    color: #262626;
+  }
+}
+.mobile {
+  display: none;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+.active {
+  display: flex !important;
+  flex-wrap: wrap;
+}
+.menu-burger {
+  margin-top: 30px;
+  height: 50px;
+}
